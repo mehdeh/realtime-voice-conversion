@@ -1,6 +1,6 @@
 # Real-time Voice Conversion
 
-Real-time voice conversion software written in **Delphi**. It captures live audio from the microphone, applies a simplified Fourier-based pitch and frequency transformation in a windowed fashion, and plays the converted voice back with minimal latency. The program also displays live waveforms of the input and converted sound.
+Real-time voice conversion software written in **Delphi**. It captures live audio from the microphone, applies a simplified Fourier-based pitch and frequency transformation in a windowed fashion, and plays the converted voice back with minimal latency. The program also displays live waveforms of the input and converted sound. **Innovation:** the Fourier-style transform is simplified and precomputed into a fixed matrix at startup, so at runtime only a fast dot product is applied per sample—no full FFT/inverse FFT in the hot path—enabling real-time conversion on typical hardware of the time.
 
 **Provincial winner** in the **4th Kharazmi Young Festival** (2002) for *Real-time Voice Conversion Software*.
 
